@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# AWS credentials
+.aws/
+credentials
+config
+
+# Archivos de entorno y secretos
+.env
+secrets.yaml
